@@ -1,0 +1,16 @@
+# Core scientific & numerical
+numpy
+scipy
+
+# Image processing
+opencv-python
+pillow
+
+# PyTorch stack (CPU version by default, replace with cu118/cu121 for GPU)
+torch
+torchvision
+
+# Web backend
+fastapi
+uvicorn
+python-multipart
